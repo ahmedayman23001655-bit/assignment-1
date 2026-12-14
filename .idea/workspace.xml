@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="309ba786-05e0-43fd-a2a7-df1b5d30b801" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Dart File" />
+      </list>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.000019838809834" />
+      <entry key="S5" value="1.0189840021434757" />
+      <entry key="S10" value="1.1935306861277815" />
+      <entry key="S30" value="2.23883146400538" />
+      <entry key="S60" value="4.569671295620431" />
+      <entry key="M2" value="9.760648383599522" />
+      <entry key="M5" value="19.86686287607034" />
+      <entry key="M10" value="27.3182203657769" />
+      <entry key="M15" value="31.04554959272578" />
+      <entry key="M30" value="35.99156244390782" />
+      <entry key="H1" value="39.16120717607812" />
+      <entry key="H2" value="40.98437276452105" />
+      <entry key="H4" value="41.978768949208636" />
+      <entry key="D1" value="68.58806249803895" />
+      <entry key="W1" value="138.60342168602676" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="3.8448836882320056E-126" />
+      <entry key="MS500" value="8.259935219844585E-26" />
+      <entry key="S2" value="5.360979670422642E-7" />
+      <entry key="S5" value="0.0031023990884563373" />
+      <entry key="S10" value="0.05569927856684286" />
+      <entry key="S30" value="0.3867672973218955" />
+      <entry key="S60" value="0.717628106227574" />
+      <entry key="M2" value="1.3908110059523173" />
+      <entry key="M5" value="2.973893742787466" />
+      <entry key="M10" value="4.1461686239201425" />
+      <entry key="M15" value="4.6711430266668845" />
+      <entry key="M30" value="5.2837917246685535" />
+      <entry key="H1" value="5.627846579345985" />
+      <entry key="H2" value="5.8102623577347075" />
+      <entry key="H4" value="5.905784517297925" />
+      <entry key="D1" value="9.23240384529623" />
+      <entry key="W1" value="18.051817260498705" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8645372313078652" />
+      <entry key="MS500" value="0.9713074955416333" />
+      <entry key="S2" value="0.992768131182351" />
+      <entry key="S5" value="1.0181373912846" />
+      <entry key="S10" value="1.2380830502701596" />
+      <entry key="S30" value="2.5938054107980144" />
+      <entry key="S60" value="5.234871967406452" />
+      <entry key="M2" value="11.065132022742034" />
+      <entry key="M5" value="22.739173963138867" />
+      <entry key="M10" value="31.386758353095544" />
+      <entry key="M15" value="35.65662470478993" />
+      <entry key="M30" value="41.24034338033154" />
+      <entry key="H1" value="44.77011863951761" />
+      <entry key="H2" value="46.78478346562963" />
+      <entry key="H4" value="47.87952692653864" />
+      <entry key="D1" value="77.8192268837819" />
+      <entry key="W1" value="156.65491056576073" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NL4CzVkBj8SUVOxhgjFSfpn6Im" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Dart Command Line App.Q10.dart.executor": "Run",
+    "Dart Command Line App.q1.dart.executor": "Run",
+    "Dart Command Line App.q2.dart.executor": "Run",
+    "Dart Command Line App.q3.dart.executor": "Run",
+    "Dart Command Line App.q4.dart.executor": "Run",
+    "Dart Command Line App.q5.dart.executor": "Run",
+    "Dart Command Line App.q6.dart.executor": "Run",
+    "Dart Command Line App.q8.dart.executor": "Run",
+    "Dart Command Line App.suiiiiiiiiiiiiiiiiiiiiiiiii.dart.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RunManager" selected="Dart Command Line App.Q10.dart">
+    <configuration name="Q10.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/Q10.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="q4.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/q4.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="q5.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/q5.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="q6.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/q6.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="q8.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/q8.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="suiiiiiiiiiiiiiiiiiiiiiiiii.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application">
+      <option name="filePath" value="$PROJECT_DIR$/bin/suiiiiiiiiiiiiiiiiiiiiiiiii.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Tests in suiiiiiiiiiiiiiiiiiiiiiiiii" type="DartTestRunConfigurationType" factoryName="Dart Test">
+      <option name="filePath" value="$PROJECT_DIR$" />
+      <option name="scope" value="FOLDER" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Dart Command Line App.Q10.dart" />
+        <item itemvalue="Dart Command Line App.q8.dart" />
+        <item itemvalue="Dart Command Line App.q6.dart" />
+        <item itemvalue="Dart Command Line App.q5.dart" />
+        <item itemvalue="Dart Command Line App.q4.dart" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="309ba786-05e0-43fd-a2a7-df1b5d30b801" name="Changes" comment="" />
+      <created>1797012890438</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797012890438</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
